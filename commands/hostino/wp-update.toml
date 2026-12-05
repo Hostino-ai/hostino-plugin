@@ -1,0 +1,6 @@
+description = "Back up, then update a WordPress site on Hostino"
+prompt = """
+Use the wordpress-maintenance skill to update this WordPress site safely: {{args}}
+If no site is given, list my WordPress sites (wordpress_list_sites) and ask which one.
+Always take a fresh backup first and wait for it to finish, then update, flush the cache and tell me exactly what changed.
+"""

@@ -1,4 +1,4 @@
-# Hostino plugin for Claude Code and Cursor
+# Hostino plugin for Claude Code, Cursor and Gemini CLI
 
 Manage your [Hostino](https://www.hostino.ai) account from your editor: deploy Node.js and Next.js apps, keep WordPress up to date, set up DNS and email, renew domains, check site health and run GPU pods. Each one is a single request in plain words.
 
@@ -14,6 +14,23 @@ The plugin connects the hosted [Hostino MCP server](https://github.com/Hostino-a
 ```
 
 Then run `/mcp`, choose `hostino`, then **Authenticate**, and sign in with your Hostino account in the browser.
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/Hostino-ai/hostino-plugin
+```
+
+Restart Gemini CLI, then run `/mcp auth hostino` and sign in with your Hostino account in the browser.
+
+The extension adds these commands:
+
+| Command | What it does |
+|---|---|
+| `/hostino:deploy` | Deploy the current project to your Node.js hosting |
+| `/hostino:renewals` | Domains and services that expire in the next 30 days |
+| `/hostino:health <site>` | Reachability from Iran and Germany, SSL, speed and SEO |
+| `/hostino:wp-update <site>` | Back up, then update a WordPress site |
 
 ### Cursor
 

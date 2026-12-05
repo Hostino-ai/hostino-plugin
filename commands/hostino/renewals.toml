@@ -1,0 +1,5 @@
+description = "What expires soon: domains and services on Hostino"
+prompt = """
+List my Hostino domains (list_domains) and services (list_services) that expire or are due within the next 30 days, sorted by date, with auto-renew status. Do not renew or pay anything; just show the list and offer the next step.
+Extra instructions from me (may be empty): {{args}}
+"""

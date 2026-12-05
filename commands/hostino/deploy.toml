@@ -1,0 +1,6 @@
+description = "Deploy the current project to your Hostino Node.js hosting"
+prompt = """
+Use the deploy-to-hostino skill to deploy the project in the current folder to my Hostino Node.js hosting.
+Check the project first (package.json at the root, the app listens on process.env.PORT, package-lock.json committed), pick the service with list_deploy_targets, confirm with me before replacing a live app, then follow the deployment until it is live and give me the URL.
+Extra instructions from me (may be empty): {{args}}
+"""

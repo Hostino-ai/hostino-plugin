@@ -1,0 +1,6 @@
+description = "Health check of a site: reachability from Iran and Germany, SSL, speed, SEO"
+prompt = """
+Use the site-health-check skill for this site: {{args}}
+If no site is given, ask which of my services to check (list_services).
+Lead with the answer (up or down), then list problems by impact, each with a concrete fix.
+"""

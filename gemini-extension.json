@@ -1,0 +1,11 @@
+{
+  "name": "hostino",
+  "version": "0.1.0",
+  "description": "Manage Hostino hosting, domains, DNS, SSL, WordPress, Node.js deploys and GPU from Gemini CLI. Remote MCP with browser sign-in; nothing to install.",
+  "mcpServers": {
+    "hostino": {
+      "httpUrl": "https://mcp.hostino.ai/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
