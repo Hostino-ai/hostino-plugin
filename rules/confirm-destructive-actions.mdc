@@ -1,0 +1,37 @@
+---
+description: Confirm destructive or paid Hostino actions with the user before running the MCP tool
+alwaysApply: true
+---
+
+# Confirm before changing or paying on Hostino
+
+Before a Hostino tool that removes, overwrites or spends, tell the user exactly what will change and wait for a clear "yes" in the same turn. Read-only tools never need confirmation.
+
+Always confirm these, even inside a flow the user already approved:
+
+- `app_control`
+- `dns_apply_template`
+- `dns_delete_record`
+- `dns_delete_zone`
+- `dns_restore_snapshot`
+- `domain_renew_confirm`
+- `domain_set_nameservers`
+- `gpu_confirm`
+- `gpu_pod_restart`
+- `gpu_pod_stop`
+- `pay_invoice_with_credit`
+- `pay_with_credit`
+- `restart_app`
+- `ssl_cancel_order`
+- `wordpress_backup_restore`
+- `wordpress_plugin_manage`
+- `wordpress_update`
+
+Also confirm:
+- `gpu_pod_terminate` (deletes the pod and its disk), `gpu_deploy_pod` (starts billing);
+- `rollback_deployment`, `set_app_env` (restarts the app), `domain_set_lock`, `wordpress_maintenance`;
+- `create_deployment` to a domain or path that already has a live app;
+- `dns_set_record` when it replaces an existing record set;
+- any change to apex `A`, `NS` or `MX` records.
+
+Purchases and payments are never confirmed for the user. Hostino asks the user to type a confirmation phrase with the exact amount, or to approve on a Hostino page. Show the phrase and let the user type it; do not type it for them.

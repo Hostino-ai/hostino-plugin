@@ -1,0 +1,9 @@
+{
+  "name": "hostino",
+  "description": "Manage Hostino from Claude Code: deploy Node.js and Next.js apps, WordPress care, DNS and email setup, domains and renewals, site health, GPU pods, invoices and tickets. Remote MCP with browser (OAuth) sign-in; nothing to install.",
+  "version": "0.1.0",
+  "author": { "name": "Hostino", "url": "https://www.hostino.ai" },
+  "homepage": "https://www.hostino.ai/mcp",
+  "repository": "https://github.com/Hostino-ai/hostino-plugin",
+  "license": "MIT"
+}

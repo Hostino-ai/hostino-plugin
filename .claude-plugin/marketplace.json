@@ -1,0 +1,12 @@
+{
+  "name": "hostino",
+  "owner": { "name": "Hostino", "url": "https://www.hostino.ai" },
+  "description": "Hostino plugin for Claude Code, straight from its repository.",
+  "plugins": [
+    {
+      "name": "hostino",
+      "source": "./",
+      "description": "Deploy and manage Hostino hosting, domains, DNS, WordPress and GPU from Claude Code."
+    }
+  ]
+}

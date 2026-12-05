@@ -1,0 +1,12 @@
+{
+  "name": "hostino",
+  "displayName": "Hostino",
+  "version": "0.1.0",
+  "description": "Deploy and manage Hostino hosting, Node.js apps, WordPress, domains, DNS, SSL and GPU from inside Cursor.",
+  "author": "Hostino",
+  "license": "MIT",
+  "homepage": "https://www.hostino.ai/mcp",
+  "repository": { "type": "git", "url": "https://github.com/Hostino-ai/hostino-plugin" },
+  "keywords": ["hosting", "nodejs", "nextjs", "deployment", "mcp", "wordpress", "dns", "iran"],
+  "logo": "assets/logo.svg"
+}

@@ -1,0 +1,13 @@
+---
+description: Use the Hostino MCP tools for anything about the user's Hostino account
+alwaysApply: true
+---
+
+# Use the Hostino tools
+
+For anything about the user's Hostino hosting, domains, DNS, SSL, WordPress, Node.js apps, GPU pods, invoices or tickets, use the `hostino` MCP tools. Do not guess values, ask the user to open the panel, or edit server files by hand.
+
+- Start with a read tool (`list_services`, `list_domains`, `list_deploy_targets`, `dns_list_records`…) and use exact ids and names from its answer.
+- A tool error contains a `request_id`; include it when the user needs to contact support.
+- If a tool says a permission is missing, ask the user to re-authenticate the `hostino` MCP server and approve that permission.
+- Never print, log or commit secrets. Set app secrets with `set_app_env`; `.env` files are not uploaded on deploy.

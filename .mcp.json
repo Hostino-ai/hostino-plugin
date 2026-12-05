@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hostino": { "type": "http", "url": "https://mcp.hostino.ai/mcp" }
+  }
+}
