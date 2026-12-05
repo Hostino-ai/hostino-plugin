@@ -28,8 +28,14 @@ Check the project:
 3. **Start the deployment:**
    - Call `create_deployment` with the `service_id`, an `app_name`, and optional `domain` (a subdomain of the same cPanel account), `app_uri` (a path such as `api`) and `node_version`.
    - It returns a single-use upload URL and the exact shell command. Run that command **from the project root**, unchanged. It packs the project without `node_modules`, `.next`, `.git` or `.env*` files; the limit is 50 MB.
+   - **On a path (`app_uri`):** the app receives the full path (for example `/api/users`). Before uploading, set `BASE_PATH=/api` with `set_app_env`. Express apps must strip that prefix from `req.url`; Next.js apps use it as `basePath` in `next.config.mjs`. The Hostino templates already do both.
+   - **`node_version`:** it applies until the app's first successful deploy.
 4. **Follow it:** poll `get_deployment_status` until `live` or `failed`. The previous version keeps serving until the new one is healthy, and comes back automatically if the new one fails.
 5. **Report:** give the user the live URL.
+
+## Deploy from GitHub
+
+For a deploy on every push, suggest the [Hostino deploy action](https://github.com/Hostino-ai/deploy-action). It needs an API token with `deploy:read` and `deploy:write`, saved as a repository secret.
 
 ## When it fails
 
@@ -41,7 +47,7 @@ Check the project:
 | `Cannot find module '…'` | Add the package to `dependencies` (not `devDependencies`) and commit `package-lock.json` |
 | `Can't resolve './Components/…'` | Linux is case-sensitive: match the import path to the file name exactly |
 | `Unsupported engine` | Deploy again with `node_version` 22, or the version in `engines` |
-| `JavaScript heap out of memory` | Make the build lighter, or set `NODE_OPTIONS=--max-old-space-size=768` |
+| `JavaScript heap out of memory`, or a build worker killed (`SIGABRT`) | The build needs more memory than the plan gives. Make the build lighter, or use a higher plan |
 | `EADDRINUSE` / health check failed | Listen on `process.env.PORT` |
 | `… is not defined` / `must be set` | Set the variable with `set_app_env` |
 | `ETIMEDOUT`, `fetch failed` during install | Commit `package-lock.json` |
